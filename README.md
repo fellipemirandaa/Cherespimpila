@@ -1,5 +1,7 @@
 # Cherespimpila
 
+![Símbolo da cherespimpila: uma fileira de dez peças retangulares com pontas azuis e, abaixo dela, uma peça central entre duas peças inclinadas que formam um V](simbolo.jpg)
+
 **Símbolo de proteção e prosperidade**
 
 ## A história
