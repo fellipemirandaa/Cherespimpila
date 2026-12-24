@@ -10,6 +10,8 @@ A cherespimpila nasceu em 2026, em Guarujá, no litoral de São Paulo, pelas mã
 
 A forma original é um arranjo artesanal de pequenas peças retangulares com pontas azuis. Ao receber um nome e um significado, o arranjo se tornou um símbolo com identidade própria.
 
+![Cartaz da Cherespimpila com o símbolo, seu significado (proteção, prosperidade e equilíbrio), ano, local e criador](cartaz.jpg)
+
 ## O significado
 
 - **Proteção:** resguardar e preservar aquilo que tem valor.
