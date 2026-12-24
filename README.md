@@ -4,6 +4,8 @@
 
 **Símbolo de proteção, prosperidade e equilíbrio**
 
+Site oficial: https://fellipemirandaa.github.io/Cherespimpila/
+
 ## A história
 
 A cherespimpila nasceu em 2026, em Guarujá, no litoral de São Paulo, pelas mãos de Fellipe Miranda. Ele queria dar forma a valores que considera essenciais: proteger o que importa, prosperar e viver em equilíbrio.
